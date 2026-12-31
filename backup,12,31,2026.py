@@ -497,7 +497,10 @@ while True:
         bot.straight(90)
         armleft.run_angle(400, -90, wait=False)
         armright.run_angle(400, 90)
-        bot.straight(-1000)
+        #backup to home
+        bot.straight(-300)
+        bot.turn(-45)
+        bot.straight(790)
         armleft.run_angle(400, 90, wait=False)
         armright.run_angle(400, -90)
         armleft.run_angle(400, -90, wait=False)
